@@ -36,3 +36,6 @@ Once the laboratory and kit are set up, students can book a session by selecting
 
 If you have some question, please contact us: booking.lab.upb@gmail.com
 
+## 8. Integrate verification with Booking API in your remote lab implementation
+
+Follow the instructions in the next [section](https://github.com/eubbc-digital/Book4RLab/wiki/How-to-integrate-Book4RLab) of the wiki.
