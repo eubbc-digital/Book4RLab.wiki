@@ -8,13 +8,13 @@ The instructor is invited to the Book4RLab platform through an email that contai
 
 ## 2. Login
 
-Once the instructor has received their login credentials, they can log in to the platform by accessing the [login page](https://eubbc-digital.upb.edu/booking/access) and entering their username and password.
+Once instructors have received their login credentials, they can log in to the platform by accessing the [login page](https://eubbc-digital.upb.edu/booking/access) and entering their username and password.
 
-## 3. Create Laboratory
+## 3. Create a Laboratory
 
 Upon logging in, the instructor will have access to the main page that contains a side navigation bar with several options, including the "Laboratories" button. Upon clicking on this button, the instructor will be taken to a table that displays a list of all the laboratories that they have previously created. To create a new laboratory, the instructor can click on the plus button and fill in the necessary information such as the laboratory name and description. After saving the information, the table of laboratories will update to reflect the newly created laboratory.
 
-## 4. Create Kit
+## 4. Create a Kit
 
 After creating the laboratory, the instructor can associate this with a kit by clicking on the association button that is in each row of the table of laboratories. This redirects to a new table of “Kits” in which the tutor can create, update or delete an associated kit.
 
@@ -22,14 +22,15 @@ A kit represents an instance of the remote lab, allowing the instructor to repli
 
 ## 5. Add a time frame
 
-A time frame allows the instructor to create several booking slots in a range of dates and hours for their students. The time frame is assigned to a kit, and there is an assignment button on the table of kits. Upon clicking on this button, the instructor will be taken to a list of time frames for the selected kit. The instructor can then click on the plus button to specify the start date, end date, start hour, end hour, and duration of each slot to create bookings.
+A time frame allows instructors to create several booking slots in a range of dates and hours for their students. The time frame is assigned to a kit, and there is an assignment button on the table of kits. Upon clicking on this button, the instructor will be taken to a list of time frames for the selected kit. 
+
+The instructor can then click on the plus button to specify the start date, end date, start hour, end hour, and duration of each slot to create bookings.
 
 ## 6. Privacy Setting
 
 The instructor can choose whether the laboratory is private or not by selecting the privacy setting option.
 
 ## 7. Booking
-
 
 Once the laboratory and kit are set up, students can book a session by selecting the desired date and time.
 
