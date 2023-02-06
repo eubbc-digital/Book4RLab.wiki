@@ -43,7 +43,7 @@ const data = await response.json();
 
 ## Handling the Response
 
-The booking API will return a response to the GET request, which will indicate whether the user has access to the laboratory at the specified time slot. If the booking API returns information, it means that the user has access, and the remote laboratory should allow access. If the Booking API returns an empty request, it means that the user does not have access, and the remote laboratory should block access.
+The booking API will return a response to the GET request, which will indicate whether the user has access to the laboratory at the specified time slot. If the booking API returns information, it means that the user has access, and thus the remote laboratory should allow control and access. If the Booking API returns an empty request, it means that the user does not have access, and the remote laboratory should block access.
 
 ```
 if (!data.length) {
