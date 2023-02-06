@@ -20,13 +20,13 @@ const pwd = urlParams.get('pwd');
 
 ## Making a GET HTTP Request
 
-The next step is to make a GET HTTP request to the booking API endpoint, http://booking.com/reservation/, with the access_key and pwd as parameters in the request body. The GET request should be structured as follows:
+The next step is to make a GET HTTP request to the booking API endpoint, https://eubbc-digital.upb.edu/booking/reservation/, with the access_key and pwd as parameters in the request body. The GET request should be structured as follows:
 
-`
+```
 GET http://booking.com/reservation/
 access_key=06a6a38a-f5a0-47c6-864e-616c19994aad
 pwd=95QtRzQuDIju3bx
-`
+```
 
 Example
 ```
