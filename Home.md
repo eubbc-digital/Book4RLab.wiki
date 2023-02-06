@@ -32,10 +32,35 @@ The instructor can choose whether the laboratory is private or not by selecting 
 
 ## 7. Booking
 
-Once the laboratory and kit are set up, students can book a session by selecting the desired date and time.
+Once the laboratory and kit are set up, students can book a session (booking) by selecting the desired date and time.
 
-If you have some question, please contact us: booking.lab.upb@gmail.com
+Each booking will have an associated URL with an access_key and pwd, used to verify access.
+
+Example of URL: 
+```
+https://www.remote-lab.edu/access_key=06a6a38a-f5a0-47c6-864e-616c19994aad&pwd=95QtRzQuDIju3bx
+``` 
+
+A single booking object stores the following data:
+
+```
+Booking Model
+start_date: datetime
+end_date: datetime
+available: boolean
+public: boolean
+access_id: UUIDField
+password: string
+owner: int
+reserved_by: int
+kit: int
+timeframe: int
+registration_date: datetime
+last_modification_date: datetime
+``` 
 
 ## 8. Integrate verification with Booking API in your remote lab implementation
 
 Follow the instructions in the next [section](https://github.com/eubbc-digital/Book4RLab/wiki/How-to-integrate-Book4RLab) of the wiki.
+
+If you have some question, please contact us: booking.lab.upb@gmail.com
