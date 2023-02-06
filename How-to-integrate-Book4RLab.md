@@ -30,7 +30,7 @@ pwd=95QtRzQuDIju3bx
 
 Example
 ```
-const response = await fetch(`http://booking.com/reservation/`, {
+const response = await fetch(`https://eubbc-digital.upb.edu/booking/reservation/`, {
   method: 'GET',
   headers: {
     'Content-Type': 'application/json'
@@ -44,3 +44,13 @@ const data = await response.json();
 ## Handling the Response
 
 The booking API will return a response to the GET request, which will indicate whether the user has access to the laboratory at the specified time slot. If the booking API returns information, it means that the user has access, and the remote laboratory should allow access. If the Booking API returns an empty request, it means that the user does not have access, and the remote laboratory should block access.
+
+```
+if (!data.length) {
+  console.log('Access Denied');
+  // your remote lab logic to deny access
+} else {
+  console.log('Access Granted');
+  // your remote lab logic to grant access
+}
+```
