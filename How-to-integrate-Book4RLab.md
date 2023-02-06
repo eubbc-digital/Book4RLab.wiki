@@ -1,5 +1,5 @@
 # Validating Bookings using the Booking API
-The booking API is an essential tool for remote laboratory owners to verify whether students have access to the laboratory during a specific time slot. Each time slot is associated with a unique access_key and password (pwd). In this guide, we will describe the steps required to validate a booking in your remote lab implementation using the booking API with Javascript, examples in other languages are also available in this wiki. 
+The booking API is an essential tool for remote laboratory owners to verify whether students have access to the laboratory during a specific time slot. Each time slot is associated with a unique access_key and password (pwd). In this guide, we will describe the steps required to validate a booking in your remote lab implementation using the booking API with Javascript, examples in other languages are also available in this wiki. Before continuing, make sure you already have configured your lab info and created a valid timeframe.
 
 ## Extracting the access_key and pwd
 
