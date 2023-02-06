@@ -14,6 +14,13 @@ Once instructors have received their login credentials, they can log in to the p
 
 Upon logging in, the instructor will have access to the main page that contains a side navigation bar with several options, including the "Laboratories" button. Upon clicking on this button, the instructor will be taken to a table that displays a list of all the laboratories that they have previously created. To create a new laboratory, the instructor can click on the plus button and fill in the necessary information such as the laboratory name and description. After saving the information, the table of laboratories will update to reflect the newly created laboratory.
 
+```
+Laboratory information
+name: laboratory name
+url: your own remote lab URL
+description: laboratory description
+``` 
+
 ## 4. Create a Kit
 
 After creating the laboratory, the instructor can associate this with a kit by clicking on the association button that is in each row of the table of laboratories. This redirects to a new table of “Kits” in which the tutor can create, update or delete an associated kit.
