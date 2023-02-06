@@ -8,7 +8,7 @@ In this guide, we will describe the steps required to validate a booking in your
 The first step in validating a booking is to extract the access_key and pwd from the URL provided to the user. The URL will typically have the following format:
 
 `
-https://www.remote-lab.edu/access_key=06a6a38a-f5a0-47c6-864e-616c19994aad&pwd=95QtRzQuDIju3bx
+https://www.remote-lab.edu/?access_key=06a6a38a-f5a0-47c6-864e-616c19994aad&pwd=95QtRzQuDIju3bx
 `
 
 The remote laboratory owner should extract the access_key and pwd from the URL and store them for use in the next step.
