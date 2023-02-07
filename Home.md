@@ -53,6 +53,10 @@ The instructor can then click on the plus button to specify the start date, end 
 ![Time frame 2](https://user-images.githubusercontent.com/38376066/217113412-bfcb0413-217a-480f-ae74-a59b3be4c29d.png)
 ![Time frames list](https://user-images.githubusercontent.com/38376066/217113452-041a45b6-14c4-4656-9466-8dc8643a32fb.png)
 
+Then, the available reservations will be displayed:
+
+![Reservations](https://user-images.githubusercontent.com/38376066/217351678-576d4fc7-9e67-4d7d-a749-dd67a4e6bf47.png)
+
 ## 6. Privacy Setting
 
 The instructor can choose whether the laboratory is private or not by selecting the privacy setting option.
