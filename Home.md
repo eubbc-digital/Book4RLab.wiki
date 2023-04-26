@@ -16,46 +16,51 @@ Once instructors have received their login credentials, they can log in to the p
 
 Upon logging in, the instructor will have access to the main page that contains a navigation bar with several options, including the "Labs" button. 
 
-![Home page](https://user-images.githubusercontent.com/38376066/219019287-2e049306-1bcf-4209-8e93-2cb53ae2dff6.jpg)
+![Home page](https://user-images.githubusercontent.com/38376066/234661185-3a8d8f40-e0c6-405e-bab1-2d784d29226a.png)
 
 Upon clicking on this button, the instructor will be taken to a table that displays a list of all the laboratories.
 
-![Labs selected](https://user-images.githubusercontent.com/38376066/219019373-e8eb743f-96db-4381-8979-6956a90cbf88.jpg)
+![Labs selected](https://user-images.githubusercontent.com/38376066/234661396-32518f80-4e6a-4fd7-9f3b-aa9ed8c09a83.png)
 
 To create a new laboratory, the instructor can click on the plus button and fill in the necessary information such as the laboratory name and description. URL field is your own remote lab URL. After saving the information, the table of laboratories will update to reflect the newly created laboratory.
 
-![Register lab](https://user-images.githubusercontent.com/38376066/219019444-69feceac-4d5b-46e7-82eb-94aa4ca1271c.jpg)
+![Register lab](https://user-images.githubusercontent.com/38376066/234661564-71600297-a9b2-460f-ba87-8fb0d6469674.png)
 
 ## 4. Create a Kit
 
 A kit represents an instance of the remote lab, allowing the instructor to replicate the laboratory multiple times. The instructor can associate this laboratory with a kit by clicking on the association button that is in each row of the table of laboratories. This redirects to a new table of “Kits” in which the instructor can create, update or delete an associated kit. All laboratories must have at least one kit.
 
-![Assign kit](https://user-images.githubusercontent.com/38376066/219019673-22418ce6-598d-423d-b57e-b79ac1f05c79.jpg)
+![Assign kit](https://user-images.githubusercontent.com/38376066/234662497-e08ae8d7-bc96-4089-b69d-15e8c0621e49.png)
 
 To create one, the instructor has to click on the plus button and specify the details such as the kit name and its description. After clicking on the button “Save”, this table will be updated.
 
-![Register kit](https://user-images.githubusercontent.com/38376066/219019842-8e5ebfb4-85db-40c6-bd13-bdebdac8e185.jpg)
+![Register kit](https://user-images.githubusercontent.com/38376066/234662594-ef84a130-9c79-4704-93d9-719c7a3c507e.png)
 
-![Kits new list](https://user-images.githubusercontent.com/38376066/219019878-f40a3d97-7d5c-4b2f-a366-fb21c70ec9de.jpg)
+![Kits new list](https://user-images.githubusercontent.com/38376066/234662654-fce5e1a7-c6f4-4679-8303-f1ede3f7beb3.png)
 
 ## 5. Add a time frame
 
 A time frame allows instructors to create several booking slots in a range of dates and hours for their students. The time frame is assigned to a kit, and there is an assignment button on the table of kits. 
 
-![Kits new list assignment button](https://user-images.githubusercontent.com/38376066/219020462-a0aef713-e268-42f1-abc0-0b3910ae62c0.jpg)
+![Kits new list assignment button](https://user-images.githubusercontent.com/38376066/234664282-82e900bd-bee4-4fd2-91ec-96af845562ab.png)
 
 Upon clicking on this button, the instructor will be taken to a list of time frames for the selected kit.
 
-![Timeframes assignment](https://user-images.githubusercontent.com/38376066/219020508-33a13b1f-273a-492c-8996-e6eee81d2503.jpg)
+![Timeframes assignment](https://user-images.githubusercontent.com/38376066/234664515-49766e80-47c7-496b-9b13-64c6f6c12657.png)
 
 The instructor can then click on the plus button to specify the start date, end date, start hour, end hour, and duration of each slot to create bookings.
 
-![Register timeframe](https://user-images.githubusercontent.com/38376066/219020554-c2e6f41d-f488-4acb-a724-ee31b3e3f3ee.jpg)
-![Timeframes list](https://user-images.githubusercontent.com/38376066/219020717-aada7ddd-0dd1-41b6-b101-e93cd5a3f97c.jpg)
+![Register timeframe](https://user-images.githubusercontent.com/38376066/234664567-3a8fda60-cba4-462b-92f5-1edcf5005ef6.png)
+
+![Timeframes list](https://user-images.githubusercontent.com/38376066/234664623-e302582f-4517-41b2-92aa-51b79e13ecae.png)
+
+Once you have set up a timeframe, just click on "New booking" and choose the lab associated with the timeframe
+
+![Check timeframes - select lab](https://user-images.githubusercontent.com/38376066/234664694-d46367ff-d55a-41b3-9ba3-630272cb6333.png)
 
 Then, the available reservations will be displayed:
 
-![Check timeframes](https://user-images.githubusercontent.com/38376066/219020788-8a73e4bc-cb99-4c08-92f0-b6c135172a8a.jpg)
+![Check timeframes - available reservations](https://user-images.githubusercontent.com/38376066/234664767-2f7661c4-52a5-42db-a3a2-9c617c76a3b9.png)
 
 ## 6. Privacy Setting
 
