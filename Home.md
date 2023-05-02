@@ -62,7 +62,7 @@ Then, the available reservations will be displayed:
 
 ![Check timeframes - available reservations](https://user-images.githubusercontent.com/38376066/234664767-2f7661c4-52a5-42db-a3a2-9c617c76a3b9.png)
 
-## 6. Privacy Setting
+## 6. Privacy Settings
 
 The instructor can choose whether the laboratory is private or not by selecting the privacy setting option.
 
@@ -74,7 +74,7 @@ Each booking will have an associated URL with an access_key and pwd, used to ver
 
 Example of URL: 
 ```
-https://www.remote-lab.edu/access_key=06a6a38a-f5a0-47c6-864e-616c19994aad&pwd=95QtRzQuDIju3bx
+https://www.your-remote-lab.edu/?access_key=06a6a38a-f5a0-47c6-864e-616c19994aad&pwd=95QtRzQuDIju3bx
 ``` 
 
 A single booking object stores the following data:
