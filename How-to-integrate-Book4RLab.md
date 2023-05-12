@@ -1,7 +1,7 @@
 # Validating reservations using the Booking API
 The booking API is an essential tool for remote laboratory owners to verify whether students have access to the laboratory during a specific time slot. Each booking is associated with a unique access_key and password (pwd). 
 
-In this guide, we will describe the steps required to validate a booking in your remote lab implementation using the booking API with JavaScript, examples in other languages are also available in this [page](https://github.com/eubbc-digital/Book4RLab/wiki/Integration-with-other-programming-languages). Before continuing, make sure you have already configured your lab info and created a valid timeframe.
+In this guide, we will describe the steps required to validate a booking in your remote lab implementation using the Booking API with JavaScript, examples in other languages are also available in this [page](https://github.com/eubbc-digital/Book4RLab/wiki/Integration-with-other-programming-languages). Before continuing, make sure you have already configured your lab info and created a valid timeframe.
 
 ## Extracting the access_key and pwd
 
@@ -22,7 +22,7 @@ const pwd = urlParams.get('pwd');
 
 ## Making a GET HTTP Request
 
-The next step is to make a GET HTTP request to the booking API endpoint, https://eubbc-digital.upb.edu/booking/api/reservation/, with the access_key and pwd as parameters in the request body. The GET request should be structured as follows:
+The next step is to make a GET HTTP request to the Booking API endpoint, https://eubbc-digital.upb.edu/booking/api/reservation/, with the access_key and pwd as parameters in the URL parameters. The GET request should be structured as follows:
 
 ```
 GET https://eubbc-digital.upb.edu/booking/api/reservation/
@@ -32,14 +32,13 @@ pwd=95QtRzQuDIju3bx
 
 Example
 ```
-const response = await fetch(`https://eubbc-digital.upb.edu/booking/api/reservation/`, {
+const data = await fetch(url, {
   method: 'GET',
   headers: {
     'Content-Type': 'application/json'
-  },
-  body: JSON.stringify({ access_key: accessKey, pwd: pwd })
+  }
 });
-    
+
 const data = await response.json();
 ```
 
