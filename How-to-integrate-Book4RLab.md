@@ -1,7 +1,7 @@
 # Validating reservations using the Booking API
 The Booking API is an essential tool for remote laboratory owners to verify whether students have access to the laboratory during a specific time slot. Each booking is associated with a unique access_key and password (pwd).
 
-In this guide, we will describe the steps required to validate a booking in your remote lab implementation using the Booking API with JavaScript, examples in other languages are also available in this [page](https://github.com/eubbc-digital/Book4RLab/wiki/Integration-with-other-programming-languages). Before continuing, make sure you have already configured your lab info and created a valid timeframe. For this tutorial, we assume your remote lab is running on a web server, this code should be implemented on your backend to validate bookings.
+In this guide, we will describe the steps required to validate a booking in your remote lab implementation using the Booking API with JavaScript, examples in other languages are also available in this [page](https://github.com/eubbc-digital/Book4RLab/wiki/Integration-with-other-programming-languages). Before continuing, make sure you have already configured your lab info and created a valid timeframe. For this tutorial, we assume your remote lab is running on a web server, this code should be implemented on your backend in order to validate bookings and grant or deny access.
 
 ## Extracting the access_key and pwd
 
