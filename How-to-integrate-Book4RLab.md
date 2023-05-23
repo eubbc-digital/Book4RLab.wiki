@@ -55,6 +55,5 @@ if (!data.length) {
 } else {
   console.log('Access Granted');
   // your remote lab logic to grant access
-  // don't forget to also check your Kit ID
 }
 ```
