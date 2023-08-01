@@ -30,13 +30,13 @@ To create a new laboratory, the instructor can click on the plus button and fill
 
 Equipment represents an instance of the remote lab, allowing the instructor to replicate the laboratory multiple times. The instructor can associate this laboratory with equipment by clicking on the association button that is in each row of the table of laboratories. This redirects to a new table of “Equipment” in which the instructor can create, update or delete an associated equipment. All laboratories must have at least one equipment.
 
-![Assign equipment](https://user-images.githubusercontent.com/38376066/234662497-e08ae8d7-bc96-4089-b69d-15e8c0621e49.png)
+![Assign equipment](https://github.com/eubbc-digital/Book4RLab/assets/20695032/ac399576-7b1c-42e6-8459-96e2e299ba32)
 
 To create one, the instructor has to click on the plus button and specify the details such as the equipment name and its description. After clicking on the button “Save”, this table will be updated.
 
-![Register equipment](https://user-images.githubusercontent.com/38376066/234662594-ef84a130-9c79-4704-93d9-719c7a3c507e.png)
+![Register equipment](https://github.com/eubbc-digital/Book4RLab/assets/20695032/b1de53a8-3324-482e-a446-ca92fbc0bc63)
 
-![Equipment new list](https://user-images.githubusercontent.com/38376066/234662654-fce5e1a7-c6f4-4679-8303-f1ede3f7beb3.png)
+![Equipment new list](https://github.com/eubbc-digital/Book4RLab/assets/20695032/2e9dff7e-34c5-4776-9210-45c55cc5299d)
 
 ## 5. Add a time frame
 
