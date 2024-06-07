@@ -84,7 +84,7 @@ This will open a dialog where the instructor must specify details such as the eq
 
 After clicking on the button “Save”, this table will be updated.
 
-## 5. Add a time frame
+## 5. Create Timeframes
 
 A time frame allows instructors to create several booking slots in a range of dates and hours for their students. The time frame is assigned to equipment, and there is an assignment button on the table of equipment.
 
@@ -125,11 +125,11 @@ Then, the available reservations will be displayed:
   <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/d3805bb1-60d8-478d-9124-12efe261e475" alt="Booking Page"/>
 </p>
 
-## 7. Booking
+## 7. Booking Information
 
 Once the laboratory and equipment are set up, students can book a session (booking) by selecting the desired date and time.
 
-Each booking will have an associated URL with an access_key and pwd, used to verify access.
+Each booking will have an associated URL with an ***access_key*** and ***pwd***, used to verify access.
 
 Example of URL: 
 ```
@@ -140,22 +140,30 @@ A single booking object stores the following data:
 
 ```
 Booking Model
-start_date: datetime
-end_date: datetime
-available: boolean
-public: boolean
-access_id: UUIDField
-password: string
-owner: int
-reserved_by: int
-equipment: int
-timeframe: int
-registration_date: datetime
-last_modification_date: datetime
+
+[
+    {
+        "id": int,
+        "start_date": datetime,
+        "end_date": datetime,
+        "available": boolean,
+        "public": boolean,
+        "access_key": uuid_field,
+        "password": string,
+        "reserved_by": {
+            "name": string,
+            "last_name": string,
+            "email": string
+        },
+        "equipment": {
+            "name": string
+        }
+    }
+]
 ``` 
 
-## 8. Integrate verification with Booking API in your remote lab implementation
+## 8. Book4RLab - Remote Laboratory Integration
 
 Follow the instructions in the next [section](https://github.com/eubbc-digital/Book4RLab/wiki/How-to-integrate-Book4RLab) of the wiki.
 
-If you have some question, please contact us: booking.lab.upb@gmail.com
+If you have some question, please contact us: [upbremotelabs@gmail.com](upbremotelabs@gmail.com)
