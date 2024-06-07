@@ -5,7 +5,7 @@ Book4RLab is a booking system that allows instructors to create and manage labor
 ## 1. Sign Up
 
 Every person can sign up and create an account for Book4RLab after verifying its email.
-If you are a teacher, you can request an instructor account to the administrator via the support email address [[upbremotelabs@gmail.com](upbremotelabs@gmail.com(]. An instructor account will let you manage your own remote laboratories.
+If you are a teacher, you can request an instructor account to the administrator via the support email address [upbremotelabs@gmail.com](upbremotelabs@gmail.com). An instructor account will let you manage your own remote laboratories.
 
 ## 2. Login
 
