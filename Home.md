@@ -16,17 +16,23 @@ If you are a teacher, you can request an instructor account to the administrator
 
 You can log in to the platform by accessing the [login page](https://eubbc-digital.upb.edu/booking/access) and entering their username and password.
 
-![Login](https://user-images.githubusercontent.com/38376066/217105933-f67f5bb3-5d5e-4244-9b3e-e4050730e63e.png)
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/53ebb3c3-424b-4f2e-ad27-bbf58dfc130b" alt="Log In Dialog"/>
+</p>
 
 ## 3. Create a Laboratory
 
 Upon logging in, the instructor will have access to the main page that contains a navigation bar with several options, including the "Laboratories" button. 
 
-![Home page](https://user-images.githubusercontent.com/38376066/234661185-3a8d8f40-e0c6-405e-bab1-2d784d29226a.png)
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/150aaf07-bf11-4563-82ca-0494e83636e7" alt="Homepage"/>
+</p>
 
 Upon clicking on this button, the instructor will be taken to a table that displays a list of all its laboratories.
 
-![Labs selected](https://user-images.githubusercontent.com/38376066/234661396-32518f80-4e6a-4fd7-9f3b-aa9ed8c09a83.png)
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/4f83a303-845d-4d9d-a33a-fec8ed7457e7" alt="List of Laboratories"/>
+</p>
 
 To create a new remote laboratory, the instructor can click on the plus button and provide the necessary information, including:
 * Name
@@ -40,9 +46,11 @@ To create a new remote laboratory, the instructor can click on the plus button a
 * Notification preference for booking placements
 * List of allowed emails for session booking.
 
-After saving the information, the table of laboratories will update to reflect the newly created laboratory.
+Dialog Section 01            |  Dialog Section 02
+:-------------------------:|:-------------------------:
+![05_register_laboratory1](https://github.com/eubbc-digital/Book4RLab/assets/81981552/da8c5fc6-2466-4956-82ac-70537a2c6cc0)  |  ![05_register_laboratory2](https://github.com/eubbc-digital/Book4RLab/assets/81981552/0cdfec51-c3d0-4c08-9be5-8da2e10da288)
 
-![Register lab](https://user-images.githubusercontent.com/38376066/234661564-71600297-a9b2-460f-ba87-8fb0d6469674.png)
+After saving the information, the table of laboratories will update to reflect the newly created laboratory.
 
 ## 4. Create Equipments
 
