@@ -46,26 +46,47 @@ To create a new remote laboratory, the instructor can click on the plus button a
 * Notification preference for booking placements
 * List of allowed emails for session booking.
 
-Dialog Section 01            |  Dialog Section 02
+Laboratory Registration Dialog (Part 1)            | Laboratory Registration Dialog (Part 2)
 :-------------------------:|:-------------------------:
 ![05_register_laboratory1](https://github.com/eubbc-digital/Book4RLab/assets/81981552/da8c5fc6-2466-4956-82ac-70537a2c6cc0)  |  ![05_register_laboratory2](https://github.com/eubbc-digital/Book4RLab/assets/81981552/0cdfec51-c3d0-4c08-9be5-8da2e10da288)
 
 After saving the information, the table of laboratories will update to reflect the newly created laboratory.
 
+The instructor can update laboratory information at any time and provide additional content specifically for the laboratory
+
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/57e131ca-7d15-4e69-8e13-7d947bbc426a" alt="Laboratory Content"/>
+</p>
+
 ## 4. Create Equipments
 
 An equipment represents an instance of the remote laboratory, allowing the instructor to replicate the laboratory multiple times.
-The instructor can associate this laboratory with equipment by clicking on the association button that is in each row of the table of laboratories. This redirects to a new table of “Equipment” in which the instructor can create, update or delete an associated equipment.
+The instructor can associate this laboratory with equipment by clicking on the association button that is in each row of the table of laboratories.
+
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/957208a8-df79-4d58-b318-a09c24f82fd3" alt="Equipment Assignment"/>
+</p>
+
+This redirects to a new table of “Equipment” in which the instructor can create, update or delete an associated equipment.
 All laboratories must have at least one equipment.
 
-![Assign equipment](https://github.com/eubbc-digital/Book4RLab/assets/20695032/ac399576-7b1c-42e6-8459-96e2e299ba32)
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/957208a8-df79-4d58-b318-a09c24f82fd3" alt="Equipment Assignment"/>
+</p>
 
-To create one, the instructor has to click on the plus button and specify details such as the equipment name, description, and the maximum number of bookings allowed per student.
+To create one, the instructor has to click on the plus button.
+
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/84fd03ad-a1e4-494b-9792-25f167ce6a7a" alt="List of Equipments"/>
+</p>
+
+This will open a dialog where the instructor must specify details such as the equipment name, description, and the maximum number of bookings allowed per student.
+
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/706982bc-19cf-46f3-b408-0f2cf0d78c0a" alt="Register Equipment"/>
+</p>
+
 After clicking on the button “Save”, this table will be updated.
-
-![Register equipment](https://github.com/eubbc-digital/Book4RLab/assets/20695032/b1de53a8-3324-482e-a446-ca92fbc0bc63)
-
-![Equipment new list](https://github.com/eubbc-digital/Book4RLab/assets/20695032/2e9dff7e-34c5-4776-9210-45c55cc5299d)
 
 ## 5. Add a time frame
 
