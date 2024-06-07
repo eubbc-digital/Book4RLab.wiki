@@ -164,6 +164,6 @@ Booking Model
 
 ## 8. Book4RLab - Remote Laboratory Integration
 
-Follow the instructions in the next [section](https://github.com/eubbc-digital/Book4RLab/wiki/How-to-integrate-Book4RLab) of the wiki.
+Follow the instructions in the next [section](https://github.com/eubbc-digital/Book4RLab/wiki/How-to-Integrate-Book4RLab) of the wiki.
 
 If you have some question, please contact us: [upbremotelabs@gmail.com](upbremotelabs@gmail.com)
