@@ -53,8 +53,6 @@ In this section we provide code for the validation HTTP request in different wel
 
 Example:
 ```
-###
-
 import requests
 
 access_key = '<your_access_key_here>'
