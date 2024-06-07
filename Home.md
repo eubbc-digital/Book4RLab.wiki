@@ -70,10 +70,6 @@ The instructor can associate this laboratory with equipment by clicking on the a
 This redirects to a new table of “Equipment” in which the instructor can create, update or delete an associated equipment.
 All laboratories must have at least one equipment.
 
-<p align="center">
-  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/957208a8-df79-4d58-b318-a09c24f82fd3" alt="Equipment Assignment"/>
-</p>
-
 To create one, the instructor has to click on the plus button.
 
 <p align="center">
@@ -90,31 +86,44 @@ After clicking on the button “Save”, this table will be updated.
 
 ## 5. Add a time frame
 
-A time frame allows instructors to create several booking slots in a range of dates and hours for their students. The time frame is assigned to equipment, and there is an assignment button on the table of equipment. 
+A time frame allows instructors to create several booking slots in a range of dates and hours for their students. The time frame is assigned to equipment, and there is an assignment button on the table of equipment.
 
-![Equipment new list assignment button](https://user-images.githubusercontent.com/38376066/234664282-82e900bd-bee4-4fd2-91ec-96af845562ab.png)
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/e4b2c7a4-3493-4aed-9e9c-3d1ef80063cf" alt="Timeframe Assignment"/>
+</p>
 
-Upon clicking on this button, the instructor will be taken to a list of time frames for the selected equipment.
+Upon clicking on this button, the instructor will be taken to a list of timeframes for the selected equipment.
 
-![Timeframes assignment](https://user-images.githubusercontent.com/38376066/234664515-49766e80-47c7-496b-9b13-64c6f6c12657.png)
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/ece52806-1fa5-48e2-933f-917fedb0a51d" alt="List of Timeframes"/>
+</p>
 
 The instructor can then click on the plus button to specify the start date, end date, start hour, end hour, and duration of each slot to create bookings.
 
-![Register timeframe](https://user-images.githubusercontent.com/38376066/234664567-3a8fda60-cba4-462b-92f5-1edcf5005ef6.png)
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/af1e7f48-22b4-4b45-9577-ceba04a1526a" alt="Register Timeframe"/>
+</p>
 
-![Timeframes list](https://user-images.githubusercontent.com/38376066/234664623-e302582f-4517-41b2-92aa-51b79e13ecae.png)
+## 6. Booking a session
 
-Once you have set up a timeframe, just click on "New Booking" and choose the laboratory associated with the timeframe
+Once you have set up a timeframe, just click on "New Booking" and choose the laboratory associated with the timeframe.
+Each laboratory is equipped with an indicator to denote the availability of timeframes.
 
-![Check timeframes - select lab](https://user-images.githubusercontent.com/38376066/234664694-d46367ff-d55a-41b3-9ba3-630272cb6333.png)
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/491b8173-a911-45dd-9514-127b03eb1c0c" alt="Laboratory Status"/>
+</p>
+
+After clicking in the "MORE INFO >>" the user can visualize the laboratory content. And can also book a session clicking in the "BOOK >>" button.
+
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/16ebf6f3-b613-4d1c-a4ca-2c29f0f962e2" alt="Laboratory Content"/>
+</p>
 
 Then, the available reservations will be displayed:
 
-![Check timeframes - available reservations](https://user-images.githubusercontent.com/38376066/234664767-2f7661c4-52a5-42db-a3a2-9c617c76a3b9.png)
-
-## 6. Privacy Settings
-
-The instructor can choose whether the laboratory is private or not by selecting the privacy setting option.
+<p align="center">
+  <img src="https://github.com/eubbc-digital/Book4RLab/assets/81981552/d3805bb1-60d8-478d-9124-12efe261e475" alt="Booking Page"/>
+</p>
 
 ## 7. Booking
 
