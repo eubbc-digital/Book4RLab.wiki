@@ -40,7 +40,7 @@ The booking API will return a *response* to the GET request, which will indicate
 
 |Valid Booking|Invalid Booking|
 |--|--|
-|If the booking API returns [a non-empty response](https://github.com/eubbc-digital/Book4RLab/wiki#7-booking-information), it means that the user has a valid reservation, and thus the remote laboratory should allow control and access. | If the Booking API returns an empty response ([]), it means that the user does not have access, and the remote laboratory should block access.|
+|If the booking API returns [a non-empty response](https://github.com/eubbc-digital/Book4RLab/wiki#7-booking-information), it means that the booking is valid, and thus the remote laboratory should allow control and access. | If the Booking API returns an empty response ([]), it means booking is not valid, and the remote laboratory should block the access.|
 
 With this in mind the laboratory owner can apply specific logic for its laboratory depending on the validity of the reservation.
 
