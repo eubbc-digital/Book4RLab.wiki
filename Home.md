@@ -148,14 +148,13 @@ Booking Model
         "end_date": datetime,
         "available": boolean,
         "public": boolean,
-        "access_key": uuid_field,
-        "password": string,
         "reserved_by": {
             "name": string,
             "last_name": string,
             "email": string
         },
         "equipment": {
+            "id": int
             "name": string
         }
     }
